@@ -15,29 +15,29 @@ to as "Hybrid".  This memo also describes multiple dimensions to
 help evaluate new methods as they emerge. 
        This memo obsoletes RFC 7799. 
     ' name="description">
-<meta content="xml2rfc 3.34.0" name="generator">
+<meta content="xml2rfc 3.35.0" name="generator">
 <meta content="active" name="keyword">
 <meta content="passive" name="keyword">
 <meta content="hybrid" name="keyword">
 <meta content="metric" name="keyword">
 <meta content="method" name="keyword">
-<meta content="draft-fioccola-ippm-rfc7799bis-latest" name="ietf.draft">
+<meta content="draft-fioccola-bpm-rfc7799bis-latest" name="ietf.draft">
 <!-- Generator version information:
-  xml2rfc 3.34.0
-    Python 3.14.5
-    ConfigArgParse 1.7.5
+  xml2rfc 3.35.0
+    Python 3.14.10
+    ConfigArgParse 1.10.2
     google-i18n-address 3.1.1
     intervaltree 3.2.1
     Jinja2 3.1.6
-    lxml 6.1.1
+    lxml 6.2.1
     natsort 8.4.0
-    platformdirs 4.10.0
+    platformdirs 4.14.9
     pycountry 24.6.1
-    PyYAML 6.0.3
-    requests 2.33.1
-    wcwidth 0.8.1
+    PyYAML 6.0.4
+    requests 2.34.2
+    wcwidth 0.9.6
 -->
-<link href="draft-fioccola-ippm-rfc7799bis.xml" rel="alternate" type="application/rfc+xml">
+<link href="draft-fioccola-bpm-rfc7799bis.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
 <style type="text/css">@font-face {
   font-family: 'Lora';
@@ -71,7 +71,6 @@ help evaluate new methods as they emerge.
   src: local('Lora Italic'), local('Lora-Italic'), url('https://martinthomson.github.io/rfc-css/fonts/lora-italic-latin-ext.woff2') format('woff2');
   unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-
 @font-face {
   font-family: 'Lora';
   font-style: italic;
@@ -120,7 +119,6 @@ help evaluate new methods as they emerge.
   src: local('Lora Regular'), local('Lora-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/lora-regular-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-
 @font-face {
   font-family: 'Lora';
   font-style: normal;
@@ -185,7 +183,6 @@ help evaluate new methods as they emerge.
   font-display: swap;
   src: local('Oxygen Mono'), local('OxygenMono-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/oxygenmono-regular-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
 }
 
 @font-face {
@@ -1039,7 +1036,7 @@ svg {
   & :is([stroke="white"], [stroke^="#fff"]) {
     stroke: var(--background-color);
   }
-  & :is([fill="black"], [fill^="#000"], :not([fill])) {
+  & :is([fill="black"], [fill^="#000"], :not([fill], [fill] *)) {
     fill: var(--text-color);
   }
   & :is([fill="white"], [fill^="#fff"]) {
@@ -1054,11 +1051,11 @@ svg {
 <thead><tr>
 <td class="left">Internet-Draft</td>
 <td class="center">Active, Passive, and Hybrid</td>
-<td class="right">July 2026</td>
+<td class="right">December 2026</td>
 </tr></thead>
 <tfoot><tr>
 <td class="left">Fioccola</td>
-<td class="center">Expires 3 January 2027</td>
+<td class="center">Expires 21 June 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
 </table>
@@ -1066,20 +1063,20 @@ svg {
 <div id="internal-metadata" class="document-information">
 <dl id="identifiers">
 <dt class="label-workgroup">Workgroup:</dt>
-<dd class="workgroup">IP Performance Measurement</dd>
+<dd class="workgroup">Benchmarking &amp; Performance Measurements</dd>
 <dt class="label-internet-draft">Internet-Draft:</dt>
-<dd class="internet-draft">draft-fioccola-ippm-rfc7799bis-latest</dd>
+<dd class="internet-draft">draft-fioccola-bpm-rfc7799bis-latest</dd>
 <dt class="label-obsoletes">Obsoletes:</dt>
 <dd class="obsoletes">
 <a href="https://www.rfc-editor.org/rfc/rfc7799" class="eref">7799</a> (if approved)</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
-<time datetime="2026-07-02" class="published">2 July 2026</time>
+<time datetime="2026-12-18" class="published">18 December 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
 <dd class="intended-status">Best Current Practice</dd>
 <dt class="label-expires">Expires:</dt>
-<dd class="expires"><time datetime="2027-01-03">3 January 2027</time></dd>
+<dd class="expires"><time datetime="2027-06-21">21 June 2027</time></dd>
 <dt class="label-authors">Author:</dt>
 <dd class="authors">
 <div class="author">
@@ -1106,15 +1103,15 @@ help evaluate new methods as they emerge.<a href="#section-abstract-1" class="pi
       </h2>
 <p id="section-note.1-1">This note is to be removed before publishing as an RFC.<a href="#section-note.1-1" class="pilcrow">¶</a></p>
 <p id="section-note.1-2">
-        The latest revision of this draft can be found at <span><a href="https://giuseppefioccola.github.io/draft-fioccola-ippm-rfc7799bis/draft-fioccola-ippm-rfc7799bis.html">https://giuseppefioccola.github.io/draft-fioccola-ippm-rfc7799bis/draft-fioccola-ippm-rfc7799bis.html</a></span>.
-        Status information for this document may be found at <span><a href="https://datatracker.ietf.org/doc/draft-fioccola-ippm-rfc7799bis/">https://datatracker.ietf.org/doc/draft-fioccola-ippm-rfc7799bis/</a></span>.<a href="#section-note.1-2" class="pilcrow">¶</a></p>
+        The latest revision of this draft can be found at <span><a href="https://giuseppefioccola.github.io/draft-fioccola-bpm-rfc7799bis/draft-fioccola-bpm-rfc7799bis.html">https://giuseppefioccola.github.io/draft-fioccola-bpm-rfc7799bis/draft-fioccola-bpm-rfc7799bis.html</a></span>.
+        Status information for this document may be found at <span><a href="https://datatracker.ietf.org/doc/draft-fioccola-bpm-rfc7799bis/">https://datatracker.ietf.org/doc/draft-fioccola-bpm-rfc7799bis/</a></span>.<a href="#section-note.1-2" class="pilcrow">¶</a></p>
 <p id="section-note.1-3">
         Discussion of this document takes place on the
-        IP Performance Measurement Working Group mailing list (<span><a href="mailto:ippm@ietf.org">mailto:ippm@ietf.org</a></span>),
-        which is archived at <span><a href="https://mailarchive.ietf.org/arch/browse/ippm/">https://mailarchive.ietf.org/arch/browse/ippm/</a></span>.
-        Subscribe at <span><a href="https://www.ietf.org/mailman/listinfo/ippm/">https://www.ietf.org/mailman/listinfo/ippm/</a></span>.<a href="#section-note.1-3" class="pilcrow">¶</a></p>
+        Benchmarking &amp; Performance Measurements Working Group mailing list (<span><a href="mailto:bpm@ietf.org">mailto:bpm@ietf.org</a></span>),
+        which is archived at <span><a href="https://mailarchive.ietf.org/arch/browse/bpm/">https://mailarchive.ietf.org/arch/browse/bpm/</a></span>.
+        Subscribe at <span><a href="https://www.ietf.org/mailman/listinfo/bpm/">https://www.ietf.org/mailman/listinfo/bpm/</a></span>.<a href="#section-note.1-3" class="pilcrow">¶</a></p>
 <p id="section-note.1-4">Source for this draft and an issue tracker can be found at
-        <span><a href="https://github.com/giuseppefioccola/draft-fioccola-ippm-rfc7799bis">https://github.com/giuseppefioccola/draft-fioccola-ippm-rfc7799bis</a></span>.<a href="#section-note.1-4" class="pilcrow">¶</a></p>
+        <span><a href="https://github.com/giuseppefioccola/draft-fioccola-bpm-rfc7799bis">https://github.com/giuseppefioccola/draft-fioccola-bpm-rfc7799bis</a></span>.<a href="#section-note.1-4" class="pilcrow">¶</a></p>
 </section>
 <div id="status-of-memo">
 <section id="section-boilerplate.1">
@@ -1135,7 +1132,7 @@ help evaluate new methods as they emerge.<a href="#section-abstract-1" class="pi
         time. It is inappropriate to use Internet-Drafts as reference
         material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
 <p id="section-boilerplate.1-4">
-        This Internet-Draft will expire on 3 January 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+        This Internet-Draft will expire on 21 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="copyright">
@@ -1949,7 +1946,7 @@ and supporting material on measurement context.<a href="#section-8-3" class="pil
 <dl class="references">
 <dt id="I-D.ietf-opsawg-rfc5706bis">[I-D.ietf-opsawg-rfc5706bis]</dt>
         <dd>
-<span class="refAuthor">Claise, B.</span>, <span class="refAuthor">Clarke, J.</span>, <span class="refAuthor">Farrel, A.</span>, <span class="refAuthor">Barguil, S.</span>, <span class="refAuthor">Pignataro, C.</span>, and <span class="refAuthor">R. Chen</span>, <span class="refTitle">"Guidelines for Considering Operations and Management in IETF Specifications"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-ietf-opsawg-rfc5706bis-05</span>, <time datetime="2026-06-26" class="refDate">26 June 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-rfc5706bis-05">https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-rfc5706bis-05</a>&gt;</span>. </dd>
+<span class="refAuthor">Claise, B.</span>, <span class="refAuthor">Clarke, J.</span>, <span class="refAuthor">Farrel, A.</span>, <span class="refAuthor">Barguil, S.</span>, <span class="refAuthor">Pignataro, C.</span>, and <span class="refAuthor">R. Chen</span>, <span class="refTitle">"Guidelines for Considering Operations and Management in IETF Specifications"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-ietf-opsawg-rfc5706bis-09</span>, <time datetime="2026-10-06" class="refDate">6 October 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-rfc5706bis-09">https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-rfc5706bis-09</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="PAM">[PAM]</dt>
         <dd>

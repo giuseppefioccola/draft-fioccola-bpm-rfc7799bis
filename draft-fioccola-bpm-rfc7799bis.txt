@@ -2,15 +2,15 @@
 
 
 
-IP Performance Measurement                                   G. Fioccola
+Benchmarking & Performance Measurements                      G. Fioccola
 Internet-Draft                                       Huawei Technologies
-Obsoletes: 7799 (if approved)                                2 July 2026
+Obsoletes: 7799 (if approved)                           18 December 2026
 Intended status: Best Current Practice                                  
-Expires: 3 January 2027
+Expires: 21 June 2027
 
 
             Active, Passive, and Hybrid Metrics and Methods
-                 draft-fioccola-ippm-rfc7799bis-latest
+                  draft-fioccola-bpm-rfc7799bis-latest
 
 Abstract
 
@@ -28,18 +28,19 @@ About This Document
    This note is to be removed before publishing as an RFC.
 
    The latest revision of this draft can be found at
-   https://giuseppefioccola.github.io/draft-fioccola-ippm-rfc7799bis/
-   draft-fioccola-ippm-rfc7799bis.html.  Status information for this
+   https://giuseppefioccola.github.io/draft-fioccola-bpm-rfc7799bis/
+   draft-fioccola-bpm-rfc7799bis.html.  Status information for this
    document may be found at https://datatracker.ietf.org/doc/draft-
-   fioccola-ippm-rfc7799bis/.
+   fioccola-bpm-rfc7799bis/.
 
-   Discussion of this document takes place on the IP Performance
-   Measurement Working Group mailing list (mailto:ippm@ietf.org), which
-   is archived at https://mailarchive.ietf.org/arch/browse/ippm/.
-   Subscribe at https://www.ietf.org/mailman/listinfo/ippm/.
+   Discussion of this document takes place on the Benchmarking &
+   Performance Measurements Working Group mailing list
+   (mailto:bpm@ietf.org), which is archived at
+   https://mailarchive.ietf.org/arch/browse/bpm/.  Subscribe at
+   https://www.ietf.org/mailman/listinfo/bpm/.
 
    Source for this draft and an issue tracker can be found at
-   https://github.com/giuseppefioccola/draft-fioccola-ippm-rfc7799bis.
+   https://github.com/giuseppefioccola/draft-fioccola-bpm-rfc7799bis.
 
 Status of This Memo
 
@@ -56,7 +57,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 3 January 2027.
+   This Internet-Draft will expire on 21 June 2027.
 
 Copyright Notice
 
@@ -693,9 +694,9 @@ Table of Contents
               Claise, B., Clarke, J., Farrel, A., Barguil, S.,
               Pignataro, C., and R. Chen, "Guidelines for Considering
               Operations and Management in IETF Specifications", Work in
-              Progress, Internet-Draft, draft-ietf-opsawg-rfc5706bis-05,
-              26 June 2026, <https://datatracker.ietf.org/doc/html/
-              draft-ietf-opsawg-rfc5706bis-05>.
+              Progress, Internet-Draft, draft-ietf-opsawg-rfc5706bis-09,
+              6 October 2026, <https://datatracker.ietf.org/doc/html/
+              draft-ietf-opsawg-rfc5706bis-09>.
 
    [PAM]      RIPE, "PAM 2001", 2001,
               <https://www.ripe.net/ripe/meetings/pam-2001>.
