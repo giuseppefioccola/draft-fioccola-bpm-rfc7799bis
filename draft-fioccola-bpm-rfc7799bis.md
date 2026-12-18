@@ -19,7 +19,7 @@ keyword:
  - metric
  - method
 venue:
-  group: "Benchmarking & Performance Measurements"
+  group: "Benchmarking &amp; Performance Measurements"
   type: "Working Group"
   mail: "bpm@ietf.org"
   arch: "https://mailarchive.ietf.org/arch/browse/bpm/"
