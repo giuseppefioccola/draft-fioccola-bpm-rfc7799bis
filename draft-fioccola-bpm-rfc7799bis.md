@@ -3,7 +3,7 @@ title: "Active, Passive, and Hybrid Metrics and Methods"
 abbrev: "Active, Passive, and Hybrid"
 category: bcp
 
-docname: draft-fioccola-ippm-rfc7799bis-latest
+docname: draft-fioccola-bpm-rfc7799bis-latest
 obsoletes: 7799
 submissiontype: IETF  # also: "independent", "editorial", "IAB", or "IRTF"
 number:
@@ -11,7 +11,7 @@ date:
 consensus: true
 v: 3
 area: "Operations and Management"
-workgroup: "IP Performance Measurement"
+workgroup: "Benchmarking & Performance Measurements"
 keyword:
  - active
  - passive
@@ -19,12 +19,12 @@ keyword:
  - metric
  - method
 venue:
-  group: "IP Performance Measurement"
+  group: "Benchmarking & Performance Measurements"
   type: "Working Group"
-  mail: "ippm@ietf.org"
-  arch: "https://mailarchive.ietf.org/arch/browse/ippm/"
-  github: "giuseppefioccola/draft-fioccola-ippm-rfc7799bis"
-  latest: "https://giuseppefioccola.github.io/draft-fioccola-ippm-rfc7799bis/draft-fioccola-ippm-rfc7799bis.html"
+  mail: "bpm@ietf.org"
+  arch: "https://mailarchive.ietf.org/arch/browse/bpm/"
+  github: "giuseppefioccola/draft-fioccola-bpm-rfc7799bis"
+  latest: "https://giuseppefioccola.github.io/draft-fioccola-bpm-rfc7799bis/draft-fioccola-bpm-rfc7799bis.html"
 
 author:
  -
